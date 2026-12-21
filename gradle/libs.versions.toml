@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-ksp = "2.3.15"
+ksp = "2.3.16"
 
 [libraries]
 ksp-api = { module = "com.google.devtools.ksp:symbol-processing-api", version.ref = "ksp" }
